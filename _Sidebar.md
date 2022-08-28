@@ -1,4 +1,4 @@
-Table of Contents
+# **Table of Contents**
 * Step 1
 * Step 2
 * Step 3
